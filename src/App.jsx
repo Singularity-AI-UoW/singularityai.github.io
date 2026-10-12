@@ -142,12 +142,28 @@ const eventSchedule = [
   },
   {
     month: "October",
-    dateLabel: "2 October 2026",
-    timeLabel: "6:00 pm - 8:00 pm",
-    title: "TBA",
-    summary: "TBA",
-    imageSrc: "",
-    location: "MSB.0.01, Hamilton Campus, University of Waikato",
+    dateLabel: "23 October 2026",
+    timeLabel: "6:00 pm - 7:30 pm",
+    title: "AI, Policy, and Society",
+    difficulty: "beginner",
+    summary:
+      "A talk by Andrew Lin, Secretary of the Singularity AI Club, on AI, policy, and society. He will look at the impact of AI in the policy-making space and how it has affected our society so far, then share his vision for the role AI is set to play in the future.",
+    imageSrc: "/ai-policy-society.jpg",
+    location:
+      "WSU Guru Lounge, Waikato Student Union Building, Hamilton Campus, University of Waikato",
+  },
+  {
+    month: "October",
+    dateLabel: "30 October 2026",
+    timeLabel: "3:00 pm - 6:30 pm",
+    title: "Nerd Fest 2026",
+    difficulty: "beginner",
+    summary:
+      "Singularity President Kang Zhou hosts a stall at Nerd Fest 2026, the School of Computing and Mathematical Sciences' third annual technology showcase. The stall combines image generation, LLM agentic computer use, and speech-to-text transcription into a single automation pipeline. Participants use their voice to control an AI agent that takes action on screen, watching it type and generate images they can download, then compete with other visitors for the best image of the day. The winner takes home a $40 prize card.",
+    imageSrc: "/nerdfest-2025.jpg",
+    location: "The Pā, Hamilton Campus, University of Waikato",
+    registrationUrl:
+      "https://crmwaikatoportal.powerappsportals.com/events/event/?id=564288d5-161f-4192-a461-4007a36e9ea7",
   },
 ];
 
